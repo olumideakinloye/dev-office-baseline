@@ -1,0 +1,107 @@
+:root {
+    --primary: #1e293b;
+    --secondary: #3b82f6;
+    --background: #f1f5f9;
+    --card-bg: #ffffff;
+    --text-dark: #0f172a;
+    --text-light: #64748b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: var(--background);
+    color: var(--text-dark);
+    min-height: 100vh;
+    position: relative;
+    width: 100vw;
+    overflow: hidden;
+}
+
+header {
+    background: var(--primary);
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.filters {
+    margin-top: 1rem;
+}
+
+.filters button {
+    padding: 0.5rem 1rem;
+    margin: 0.3rem;
+    border: none;
+    cursor: pointer;
+    background: var(--secondary);
+    color: white;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.filters button:hover {
+    opacity: 0.85;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    color: var(--text-light);
+}
+
+.role {
+    margin-top: 0.8rem;
+    font-weight: bold;
+    color: var(--secondary);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: var(--primary);
+    color: white;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .filters button {
+        width: 100%;
+        margin: 0.4rem 0;
+    }
+}

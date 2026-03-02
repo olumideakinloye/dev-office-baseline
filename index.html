@@ -1,13 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dev-Office-Baseline</title>
-    <link rel="stylesheet" href="index.css">
-</head>
-<body>
-    
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Dev Office Team</h1>
+      <div class="filters">
+        <button data-role="all">All</button>
+        <button data-role="Frontend">Frontend</button>
+        <button data-role="Backend">Backend</button>
+      </div>
+    </header>
+
+    <section id="team-container" class="team-grid">
+      <!-- Cards will be injected here -->
+    </section>
+
+    <footer>
+      <p>© 2026 Dev Office. All rights reserved.</p>
+    </footer>
     <script src="index.js"></script>
-</body>
+  </body>
 </html>
